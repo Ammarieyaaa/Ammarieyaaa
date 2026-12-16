@@ -18,24 +18,7 @@ Pull requests to other teams' projects, reviewed and merged by their maintainers
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/title-projects-dark-2.svg"><img src="assets/v4/title-projects-light-2.svg" height="72" alt="Personal projects"></picture>
-
-<p>
-  <a href="https://github.com/Ammarieyaaa/ProbeLLM"><img src="assets/v4/project-probellm.svg" width="49%" alt="ProbeLLM: LLM red-teaming. Fires prompt-injection, jailbreak and data-exfiltration attacks at a chatbot, then reports which ones got through."></a>
-  <a href="https://github.com/Ammarieyaaa/Lahja"><img src="assets/v4/project-lahja.svg" width="49%" alt="Lahja: multilingual evaluation. Compares two LLMs in French, MSA and Tunisian Derja, and tells you whether a quality drop is real or noise."></a>
-</p>
-<p>
-  <a href="https://github.com/Ammarieyaaa/eterna"><img src="assets/v4/project-eterna.svg" width="49%" alt="Eterna: 2nd of nearly 60 teams. Ethical AI hackathon: archive videos transcribed, Derja included, and searchable in your own words. I led a team of five."></a>
-  <a href="https://github.com/Ammarieyaaa/zitflow"><img src="assets/v4/project-zitflow.svg" width="49%" alt="ZitFlow: operations research. The Tunisian olive oil supply chain, grove to customer: 9 chained optimization models behind a Streamlit app."></a>
-</p>
-<p>
-  <a href="https://github.com/Ammarieyaaa/cis-auditor"><img src="assets/v4/project-cis-auditor.svg" width="49%" alt="CIS Auditor: 165 rules, 104 tests. Audits Windows and Linux machines against CIS-based rules. Built at RAM Security."></a>
-  <a href="https://github.com/Ammarieyaaa/load-balancing-High-Availability"><img src="assets/v4/project-high-availability.svg" width="49%" alt="High availability: HAProxy load balancing, Keepalived/VRRP failover, Prometheus and Grafana."></a>
-</p>
-
-<br>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/title-tools-dark-3.svg"><img src="assets/v4/title-tools-light-3.svg" height="72" alt="Tools I've shipped with"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/title-tools-dark-4.svg"><img src="assets/v4/title-tools-light-4.svg" height="72" alt="Tools I've shipped with"></picture>
 
 <img src="assets/v4/tools-globe.svg" width="100%" alt="Rotating glass globe with the logos of the tools I have shipped with: Python, TypeScript, FastAPI, Flask, Django, React, Next.js, Tailwind CSS, Streamlit, PostgreSQL, scikit-learn, SQLAlchemy, Ollama, Docker, Kubernetes, GitLab, AWS, Microsoft Azure, Google Cloud, Grafana, Prometheus, NGINX, OWASP, GitHub Actions, Linux, Git, Spring Boot, .NET.">
 
