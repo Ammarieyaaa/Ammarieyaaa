@@ -38,13 +38,7 @@ Pull requests to other teams' projects, reviewed and merged by their maintainers
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/title-internships-dark-2.svg"><img src="assets/v4/title-internships-light-2.svg" height="72" alt="Where I interned"></picture>
-
-<a href="https://eyaammari.me/#internships"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/internships-dark-2.svg"><img src="assets/v4/internships-light-2.svg" width="100%" alt="Where I interned: RAM Security, Orange Tunisie, Anqua Edge Innovation."></picture></a>
-
-<br>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/title-tools-dark-2.svg"><img src="assets/v4/title-tools-light-2.svg" height="72" alt="Tools I've shipped with"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/title-tools-dark-3.svg"><img src="assets/v4/title-tools-light-3.svg" height="72" alt="Tools I've shipped with"></picture>
 
 <img src="assets/v4/tools-globe.svg" width="100%" alt="Rotating glass globe with the logos of the tools I have shipped with: Python, TypeScript, FastAPI, Flask, Django, React, Next.js, Tailwind CSS, Streamlit, PostgreSQL, scikit-learn, SQLAlchemy, Ollama, Docker, Kubernetes, GitLab, AWS, Microsoft Azure, Google Cloud, Grafana, Prometheus, NGINX, OWASP, GitHub Actions, Linux, Git, Spring Boot, .NET.">
 
