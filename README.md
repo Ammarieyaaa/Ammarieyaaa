@@ -12,9 +12,9 @@
 
 Pull requests to other teams' projects, reviewed and merged by their maintainers.
 
-<a href="https://github.com/NVIDIA/cudf-spark-jni/pulls?q=is%3Apr+author%3AAmmarieyaaa+is%3Amerged"><img src="assets/v4/oss-nvidia-2.svg" width="100%" alt="NVIDIA, cudf-spark-jni: 3 merged PRs. #5714 JNI_CUDA_TRY and JNI_CHECK_CUDA macros, 149 places across 37 files. #5690 JNI_* error and CUDA attribute macros, 567 places across 86 files. #5603 namespace rename, 218 files."></a>
+<a href="https://github.com/NVIDIA/cudf-spark-jni/pulls?q=is%3Apr+author%3AAmmarieyaaa+is%3Amerged"><img src="assets/v4/oss-nvidia-3.svg" width="100%" alt="NVIDIA, cudf-spark-jni: 3 merged PRs. #5714 JNI_CUDA_TRY and JNI_CHECK_CUDA macros, 149 places across 37 files. #5690 JNI_* error and CUDA attribute macros, 567 places across 86 files. #5603 namespace rename, 218 files."></a>
 
-<a href="https://github.com/OWASP/Nettacker/pull/2003"><img src="assets/v4/oss-owasp-2.svg" width="100%" alt="OWASP, Nettacker: merged. #2003 added the 68 missing Arabic translations to ar.yaml."></a>
+<a href="https://github.com/OWASP/Nettacker/pull/2003"><img src="assets/v4/oss-owasp-3.svg" width="100%" alt="OWASP, Nettacker: merged. #2003 added the 68 missing Arabic translations to ar.yaml."></a>
 
 <br>
 
