@@ -8,17 +8,17 @@
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/title-open-source-dark-2.svg"><img src="assets/v4/title-open-source-light-2.svg" height="72" alt="Open-source contributions"></picture>
+### Open source contributions
 
 Pull requests to other teams' projects, reviewed and merged by their maintainers.
 
-<a href="https://github.com/NVIDIA/cudf-spark-jni/pulls?q=is%3Apr+author%3AAmmarieyaaa+is%3Amerged"><img src="assets/v4/oss-nvidia-3.svg" width="100%" alt="NVIDIA, cudf-spark-jni: 3 merged PRs. #5714 JNI_CUDA_TRY and JNI_CHECK_CUDA macros, 149 places across 37 files. #5690 JNI_* error and CUDA attribute macros, 567 places across 86 files. #5603 namespace rename, 218 files."></a>
+<a href="https://github.com/NVIDIA/cudf-spark-jni/pulls?q=is%3Apr+author%3AAmmarieyaaa+is%3Amerged"><img src="assets/v4/oss-nvidia-4.svg" width="100%" alt="NVIDIA, cudf-spark-jni: 3 merged PRs. #5714 JNI_CUDA_TRY and JNI_CHECK_CUDA macros, 149 places across 37 files. #5690 JNI_* error and CUDA attribute macros, 567 places across 86 files. #5603 namespace rename, 218 files."></a>
 
-<a href="https://github.com/OWASP/Nettacker/pull/2003"><img src="assets/v4/oss-owasp-3.svg" width="100%" alt="OWASP, Nettacker: merged. #2003 added the 68 missing Arabic translations to ar.yaml."></a>
+<a href="https://github.com/OWASP/Nettacker/pull/2003"><img src="assets/v4/oss-owasp-4.svg" width="100%" alt="OWASP, Nettacker: merged. #2003 added the 68 missing Arabic translations to ar.yaml."></a>
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/title-tools-dark-4.svg"><img src="assets/v4/title-tools-light-4.svg" height="72" alt="Tools I've shipped with"></picture>
+### Tools I’ve shipped with
 
 <img src="assets/v4/tools-globe.svg" width="100%" alt="Rotating glass globe with the logos of the tools I have shipped with: Python, TypeScript, FastAPI, Flask, Django, React, Next.js, Tailwind CSS, Streamlit, PostgreSQL, scikit-learn, SQLAlchemy, Ollama, Docker, Kubernetes, GitLab, AWS, Microsoft Azure, Google Cloud, Grafana, Prometheus, NGINX, OWASP, GitHub Actions, Linux, Git, Spring Boot, .NET.">
 
