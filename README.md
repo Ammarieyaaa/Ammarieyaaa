@@ -12,12 +12,9 @@
 
 Pull requests to other teams' projects, reviewed and merged by their maintainers.
 
-**NVIDIA · [cudf-spark-jni](https://github.com/NVIDIA/cudf-spark-jni)**: CUDA error handling. The library depended on internal helper macros from cudf; I gave it its own copies, with unit tests, and migrated the code:
-- [#5690](https://github.com/NVIDIA/cudf-spark-jni/pull/5690) error and CUDA attribute macros, **567 places across 86 files**
-- [#5714](https://github.com/NVIDIA/cudf-spark-jni/pull/5714) CUDA error-checking macros, **149 places across 37 files**
-- [#5603](https://github.com/NVIDIA/cudf-spark-jni/pull/5603) `spark_rapids_jni` → `cudf_spark_jni` namespace rename, 218 files
+<a href="https://github.com/NVIDIA/cudf-spark-jni/pulls?q=is%3Apr+author%3AAmmarieyaaa+is%3Amerged"><img src="assets/v4/oss-nvidia.svg" width="100%" alt="NVIDIA, cudf-spark-jni: 3 merged PRs. #5714 JNI_CUDA_TRY and JNI_CHECK_CUDA macros, 149 places across 37 files. #5690 JNI_* error and CUDA attribute macros, 567 places across 86 files. #5603 namespace rename, 218 files."></a>
 
-**OWASP · [Nettacker](https://github.com/OWASP/Nettacker)**: [#2003](https://github.com/OWASP/Nettacker/pull/2003) completed the Arabic translation as a native speaker, keeping every placeholder and command-line flag intact.
+<a href="https://github.com/OWASP/Nettacker/pull/2003"><img src="assets/v4/oss-owasp.svg" width="100%" alt="OWASP, Nettacker: merged. #2003 added the 68 missing Arabic translations to ar.yaml."></a>
 
 <br>
 
