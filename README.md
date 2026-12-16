@@ -1,4 +1,4 @@
-<p align="center"><a href="https://eyaammari.me/"><img src="assets/v4/badge-2.svg" width="320" alt="Eya Ammari's badge: open to work, scan for LinkedIn."></a></p>
+<p align="center"><a href="https://eyaammari.me/"><img src="assets/v4/badge-2.svg" width="380" alt="Eya Ammari's badge: open to work, scan for LinkedIn."></a></p>
 
 <br>
 
