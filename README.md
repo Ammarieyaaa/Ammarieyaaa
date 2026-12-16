@@ -16,4 +16,4 @@
 
 <br>
 
-<p align="center"><sub>Arabic (native) · French · English · German (beginner) &nbsp;·&nbsp; more on <a href="https://eyaammari.me/">eyaammari.me</a></sub></p>
+<p align="center"><sub>More on <a href="https://eyaammari.me/">eyaammari.me</a></sub></p>
