@@ -12,7 +12,7 @@
 
 ### Tools I’ve shipped with
 
-<img src="assets/v4/tools-globe.svg" width="100%" alt="Rotating glass globe with the logos of the tools I have shipped with: Python, TypeScript, FastAPI, Flask, Django, React, Next.js, Tailwind CSS, Streamlit, PostgreSQL, scikit-learn, SQLAlchemy, Ollama, Docker, Kubernetes, GitLab, AWS, Microsoft Azure, Google Cloud, Grafana, Prometheus, NGINX, OWASP, GitHub Actions, Linux, Git, Spring Boot, .NET.">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/tools-dark.svg"><img src="assets/v4/tools-light.svg" width="100%" alt="Tools I've shipped with: Python, TypeScript, FastAPI, Flask, Django, React, Next.js, Tailwind CSS, Streamlit, PostgreSQL, scikit-learn, SQLAlchemy, Ollama, Docker, Kubernetes, GitLab, AWS, Microsoft Azure, Google Cloud, Grafana, Prometheus, NGINX, OWASP, GitHub Actions, Linux, Git, Spring Boot, .NET."></picture>
 
 <br>
 
