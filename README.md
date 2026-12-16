@@ -1,4 +1,4 @@
-<p align="center"><a href="https://eyaammari.me/"><img src="assets/v4/badge-2.svg" width="400" alt="Eya Ammari's badge: open to work, scan for LinkedIn."></a></p>
+<p align="center"><a href="https://eyaammari.me/"><img src="assets/v4/badge-2.svg" width="260" alt="Eya Ammari's badge: open to work, scan for LinkedIn."></a></p>
 
 <p align="center">
   <a href="https://eyaammari.me/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/btn-portfolio-dark.svg"><img src="assets/v4/btn-portfolio-light.svg" height="44" alt="See my portfolio"></picture></a>
@@ -12,9 +12,9 @@
 
 Pull requests to other teams' projects, reviewed and merged by their maintainers.
 
-<a href="https://github.com/NVIDIA/cudf-spark-jni/pulls?q=is%3Apr+author%3AAmmarieyaaa+is%3Amerged"><img src="assets/v4/oss-nvidia.svg" width="100%" alt="NVIDIA, cudf-spark-jni: 3 merged PRs. #5714 JNI_CUDA_TRY and JNI_CHECK_CUDA macros, 149 places across 37 files. #5690 JNI_* error and CUDA attribute macros, 567 places across 86 files. #5603 namespace rename, 218 files."></a>
+<a href="https://github.com/NVIDIA/cudf-spark-jni/pulls?q=is%3Apr+author%3AAmmarieyaaa+is%3Amerged"><img src="assets/v4/oss-nvidia-2.svg" width="100%" alt="NVIDIA, cudf-spark-jni: 3 merged PRs. #5714 JNI_CUDA_TRY and JNI_CHECK_CUDA macros, 149 places across 37 files. #5690 JNI_* error and CUDA attribute macros, 567 places across 86 files. #5603 namespace rename, 218 files."></a>
 
-<a href="https://github.com/OWASP/Nettacker/pull/2003"><img src="assets/v4/oss-owasp.svg" width="100%" alt="OWASP, Nettacker: merged. #2003 added the 68 missing Arabic translations to ar.yaml."></a>
+<a href="https://github.com/OWASP/Nettacker/pull/2003"><img src="assets/v4/oss-owasp-2.svg" width="100%" alt="OWASP, Nettacker: merged. #2003 added the 68 missing Arabic translations to ar.yaml."></a>
 
 <br>
 
