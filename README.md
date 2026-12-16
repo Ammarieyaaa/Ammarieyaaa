@@ -1,16 +1,8 @@
-<p align="center"><a href="https://eyaammari.me/"><img src="assets/v4/badge-2.svg" width="260" alt="Eya Ammari's badge: open to work, scan for LinkedIn."></a></p>
-
-<p align="center">
-  <a href="https://eyaammari.me/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/btn-portfolio-dark.svg"><img src="assets/v4/btn-portfolio-light.svg" height="44" alt="See my portfolio"></picture></a>
-  <a href="https://eyaammari.me/Eya_Ammari_CV.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/btn-cv-dark.svg"><img src="assets/v4/btn-cv-light.svg" height="44" alt="Download CV"></picture></a>
-  <a href="https://www.linkedin.com/in/amari-eya/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v4/btn-linkedin-dark.svg"><img src="assets/v4/btn-linkedin-light.svg" height="44" alt="LinkedIn"></picture></a>
-</p>
+<p align="center"><a href="https://eyaammari.me/"><img src="assets/v4/badge-2.svg" width="320" alt="Eya Ammari's badge: open to work, scan for LinkedIn."></a></p>
 
 <br>
 
 ### Open source contributions
-
-Pull requests to other teams' projects, reviewed and merged by their maintainers.
 
 <a href="https://github.com/NVIDIA/cudf-spark-jni/pulls?q=is%3Apr+author%3AAmmarieyaaa+is%3Amerged"><img src="assets/v4/oss-nvidia-4.svg" width="100%" alt="NVIDIA, cudf-spark-jni: 3 merged PRs. #5714 JNI_CUDA_TRY and JNI_CHECK_CUDA macros, 149 places across 37 files. #5690 JNI_* error and CUDA attribute macros, 567 places across 86 files. #5603 namespace rename, 218 files."></a>
 
